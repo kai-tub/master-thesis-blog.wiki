@@ -1,1 +1,1 @@
-A place to save large visualizations to.
+Wiki is just used to save some visualizations.
